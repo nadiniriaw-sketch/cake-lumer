@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cake Lumer | Beranda</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            line-height: 1.7;
+            padding-top: 56px;
+        }
+
+        /* Banner Utama dengan Foto Estetik */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
+                        url('https://images.unsplash.com/photo-1565060195820-449875f1af5e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=90') center/cover no-repeat;
+            color: white;
+            padding: 120px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: clamp(2rem, 6vw, 3rem);
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 1.15rem;
+            max-width: 700px;
+            margin: 0 auto 30px;
+        }
+
+        .card {
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            border: none;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            height: 100%;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+        }
+
+        footer {
+            background-color: #212529;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navigasi -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">🍰 Cake Lumer</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link active" href="index.html">Beranda</a></li>
+                <li class="nav-item"><a class="nav-link" href="tentang.html">Tentang</a></li>
+                <li class="nav-item"><a class="nav-link" href="katalog.html">Katalog</a></li>
+                <li class="nav-item"><a class="nav-link" href="bayar.html">Bayar</a></li>
+                <li class="nav-item"><a class="nav-link" href="kontak.html">Kontak</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Bagian Banner / Foto Utama -->
+<section class="hero">
+    <div class="container">
+        <h1>Selamat Datang di Cake Lumer</h1>
+        <p>Kue lembut, rasa istimewa, dan lumer di mulut. Dibuat segar setiap hari dengan bahan pilihan terbaik.</p>
+        <a href="katalog.html" class="btn btn-warning btn-lg fw-semibold">Lihat Koleksi Kue</a>
+    </div>
+</section>
+
+<!-- Keunggulan Toko -->
+<section class="py-5 bg-light">
+    <div class="container text-center">
+        <h3 class="mb-4">Kenapa Memilih Kami?</h3>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card p-4">
+                    <h5>🍫 Bahan Berkualitas</h5>
+                    <p>Menggunakan bahan segar dan terbaik, tanpa pengawet berbahaya.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card p-4">
+                    <h5>💯 Rasa Terjamin</h5>
+                    <p>Resep khas, tekstur lembut, dan rasa yang pas di lidah.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card p-4">
+                    <h5>🚚 Pengiriman Aman</h5>
+                    <p>Dikemas rapi dan aman, sampai ke tujuan dalam kondisi sempurna.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="container">
+        <p>&copy; 2026 Cake Lumer | Proyek UAS TIK</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        console.log("Halaman Beranda siap dengan foto yang benar!");
+    });
+</script>
+</body>
+</html>

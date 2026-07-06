@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cake Lumer | Katalog</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            line-height: 1.7;
+            padding-top: 56px;
+        }
+
+        .card {
+            border-radius: 12px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            border: none;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            height: 100%;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+        }
+
+        .card-img-top {
+            height: 220px;
+            object-fit: cover;
+            width: 100%;
+        }
+
+        .harga {
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: #92400e;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigasi -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">🍰 Cake Lumer</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tentang.html">Tentang</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="katalog.html">Katalog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bayar.html">Bayar</a></li>
+                    <li class="nav-item"><a class="nav-link" href="kontak.html">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Bagian Katalog -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="mb-5 text-center">📋 6 Pilihan Cake Lumer</h2>
+            <div class="row g-4">
+
+                <!-- Produk 1 - Cokelat Lumer -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100">
+                        <img src="https://images.unsplash.com/photo-1624353365286-3f8d62daad51?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=85"
+                            class="card-img-top" alt="Cokelat Lumer">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Cokelat Lumer</h5>
+                            <p class="card-text">Tekstur lembut, isian cokelat asli yang meleleh di mulut.</p>
+                            <p class="harga">Rp 35.000</p>
+                            <a href="bayar.html" class="btn btn-dark w-100">Pesan Sekarang</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produk 2 - Keju Lumer -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100">
+                        <img src="https://tse1.mm.bing.net/th/id/OIP.xPO-IXgLgZCV_sZlaHStvgHaEK?pid=Api&P=0&h=180"
+                            class="card-img-top" alt="Keju Lumer">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Keju Lumer</h5>
+                            <p class="card-text">Perpaduan keju gurih dan susu segar, lembut & lumer sempurna.</p>
+                            <p class="harga">Rp 38.000</p>
+                            <a href="bayar.html" class="btn btn-dark w-100">Pesan Sekarang</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produk 3 - Matcha Lumer -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100">
+                        <img src="https://tse3.mm.bing.net/th/id/OIP.fjpNRXYDArtNJgL6m7zN8gHaE8?pid=Api&P=0&h=180"
+                            class="card-img-top" alt="Matcha Lumer">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Matcha Lumer</h5>
+                            <p class="card-text">Rasa teh hijau asli, lembut, tidak terlalu manis dan menyegarkan.</p>
+                            <p class="harga">Rp 35.000</p>
+                            <a href="bayar.html" class="btn btn-dark w-100">Pesan Sekarang</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produk 4 - Tiramisu Lumer -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100">
+                        <img src="https://tse1.mm.bing.net/th/id/OIP.TzLrnl4iuOLXz-35mk3SBAHaEK?pid=Api&P=0&h=180">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Tiramisu Lumer</h5>
+                            <p class="card-text">Perpaduan kopi dan keju krim, lembut dan rasa klasik yang nikmat.</p>
+                            <p class="harga">Rp 42.000</p>
+                            <a href="bayar.html" class="btn btn-dark w-100">Pesan Sekarang</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produk 5 - Stroberi Lumer -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100">
+                        <img src="https://png.pngtree.com/thumb_back/fw800/background/20220311/pngtree-strawberry-mousse-cheese-birthday-cake-image_1031388.jpg"
+                            class="card-img-top" alt="Stroberi Lumer">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Stroberi Lumer</h5>
+                            <p class="card-text">Isian selai stroberi asli, manis segar dan lumer di setiap gigitan.</p>
+                            <p class="harga">Rp 50.000</p>
+                            <a href="bayar.html" class="btn btn-dark w-100">Pesan Sekarang</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produk 6 - Red Velvet Lumer -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100">
+                        <img src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=85"
+                            class="card-img-top" alt="Red Velvet Lumer">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Red Velvet Lumer</h5>
+                            <p class="card-text">Tekstur lembut khas, dilapisi krim keju yang lumer dan lembut.</p>
+                            <p class="harga">Rp 45.000</p>
+                            <a href="bayar.html" class="btn btn-dark w-100">Pesan Sekarang</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-3 text-center">
+        <div class="container">
+            <p>&copy; 2026 Cake Lumer | Proyek UAS TIK</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            console.log("Halaman Katalog diperbarui, semua foto siap tampil!");
+        });
+    </script>
+</body>
+
+</html>
